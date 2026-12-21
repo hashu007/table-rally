@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Table Rally — 3D Table Tennis</title><link rel="stylesheet" href="/style.css?rev=reach-13"></head>
+<body><header><div class="brand"><span class="mark">◒</span> TABLE<span>RALLY</span></div><div class="header-right"><span class="live-dot"></span> ARCADE CLUB <span class="divider"></span> <span class="edition">SPORTS / 01</span></div></header>
+<main><section class="intro"><div class="eyebrow"><span class="accent-line"></span> ARCADE SPORTS</div><h1>Table Tennis <span>3D</span></h1><p>Fast rallies. Precise returns. Play the table.</p></section>
+<div class="layout"><div class="court-column"><section class="arena"><div class="arena-top"><span><i class="live-dot"></i> <b>COURT 01</b></span><span id="status" class="status">PRACTICE COURT</span></div>
+<div class="scoreboard"><div><small id="label0">YOU</small><strong id="score0">0</strong></div><span class="score-dash">:</span><div><small id="label1">CPU</small><strong id="score1">0</strong></div></div>
+<canvas id="court" aria-label="3D table tennis court"></canvas>
+<div id="message" class="court-message"></div><div class="arena-bottom"><span>◆ &nbsp; INDOOR ARENA</span><button id="fullscreen" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button></div></section>
+<section class="panel shot-panel"><div class="eyebrow">SHOT DIRECTION</div><h2>Place your shot</h2><p>Move your cursor anywhere on the page. The green target on the opponent’s half follows your cursor. Tap the table to aim on touch screens.</p></section></div>
+<aside><div class="panel"><div class="eyebrow">GAME SETUP</div><h2>Choose a match</h2><button class="mode active" id="solo"><span class="mode-icon">◉</span><span><b>Solo practice</b><small>Play against the CPU</small></span><em>✓</em></button>
+<button class="mode" id="online"><span class="mode-icon">♧</span><span><b>Online 1 vs 1</b><small>Invite a friend</small></span><em></em></button>
+<div id="roombox" hidden><button class="primary" id="create">Create room</button><div class="join"><input id="code" maxlength="5" placeholder="Room code" aria-label="Room code"><button id="join">Join</button></div><p id="roominfo" role="status"></p><button id="copy" hidden>Copy invite</button></div>
+<div id="difficulty-box"><label for="difficulty">CPU difficulty</label><select id="difficulty"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select></div>
+<div id="hand-box"><label for="hand">Racket hand</label><select id="hand"><option value="right">Right hand</option><option value="left">Left hand</option></select><small>Press Q to switch hands.</small></div>
+<button class="primary" id="start">Start match <span>→</span></button><button class="secondary" id="reset">Reset match</button></div>
+<div class="panel controls"><div class="eyebrow">HOW TO PLAY</div><h2>Controls</h2><div class="control-row"><span>Move player</span><b>W A S D / ↑ ↓ ← →</b></div><div class="control-row"><span>Aim</span><b>OPPONENT'S HALF</b></div><div class="control-row"><span>Fast shot</span><b>RIGHT CLICK</b></div><div class="control-row"><span>Slow shot</span><b>LEFT CLICK</b></div><div class="control-row"><span>Normal shot</span><b>SPACE</b></div><p>The pointer follows your cursor across the page. Use the keyboard to move your player. Wait for the bounce before swinging.</p><p id="model-status" role="status">Loading player model…</p><div class="touch"><button data-key="left">←</button><button data-key="up">↑</button><button data-key="down">↓</button><button data-key="right">→</button><button data-key="swing">Swing</button></div></div></aside></div>
+<footer><span>TABLE RALLY / ARCADE CLUB</span><span>3D TABLE TENNIS</span></footer></main><script type="module">
+import('/app.js?rev=reach-13').catch(error=>{
+ document.getElementById('message').textContent='Game could not load. Restart the game server and refresh.';
+ console.error(error);
+});
+</script></body></html>
+
